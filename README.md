@@ -24,4 +24,4 @@
 | [W12](https://github.com/fyuze011419-byte/ml-week12) | RNN 血糖預測 | GRU RMSE 11.40 |
 | [W14](https://github.com/fyuze011419-byte/ml-week14) | CNN 影像辨識 | 鞋子與包包 99.3% |
 | [W15](https://github.com/fyuze011419-byte/ml-week15) | 時間序列 | SARIMA 勝過 LSTM |
-| [W16]() | 期末報告：CNN 影像辨識延伸應用 |  |
+| [W16](https://github.com/fyuze011419-byte/Vanguard-CNN) | 期末報告：用 CNN 分辨先導者卡片的國家 | 整張卡 62.5%，只看插圖 37.5% |
